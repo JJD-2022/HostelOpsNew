@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413386274935",
+    "project_id": "hostelopsnew",
+    "storage_bucket": "hostelopsnew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413386274935:android:56de1ac6007f8969062e72",
+        "android_client_info": {
+          "package_name": "com.example.hostelops"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbVx1PcqSO19-wqovZxiwKbNPsbl598AI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
